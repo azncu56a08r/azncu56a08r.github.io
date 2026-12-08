@@ -1,0 +1,862 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国产亚州v一二三综合 | 声屿数字影像实验室_原创作品与制作观察</title>
+<meta name="description" content="国产亚州v一二三综合是声屿数字影像实验室的数字影像内容栏目，聚焦原创短片、制作工艺与行业观察，为观众与创作者提供可信的影像内容与制作参考。">
+<meta name="keywords" content="国产亚州v一二三综合,数字影像,原创短片,影像制作,行业观察,声屿实验室">
+<meta name="theme-color" content="#1b3a5c">
+<link rel="canonical" href="https://www.shengyulab.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "声屿数字影像实验室",
+      "url": "https://www.shengyulab.example/",
+      "inLanguage": "zh-CN",
+      "description": "国产亚州v一二三综合数字影像内容栏目，聚焦原创短片、制作工艺与行业观察。"
+    },
+    {
+      "@type": "Organization",
+      "name": "声屿数字影像实验室",
+      "url": "https://www.shengyulab.example/",
+      "foundingDate": "2016-04-18",
+      "areaServed": "中国大陆",
+      "description": "以原创短片与影像制作工艺为核心的内容与研究机构，运营国产亚州v一二三综合影像栏目。"
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#12202e;
+  --ink-soft:#3d5265;
+  --paper:#f3f6f9;
+  --card:#ffffff;
+  --brand:#1b3a5c;
+  --brand-2:#2f6f8f;
+  --accent:#c76a3d;
+  --accent-soft:#f2dfd4;
+  --line:#d9e2ea;
+  --shadow:0 10px 28px rgba(18,32,46,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+h1,h2,h3{line-height:1.3;color:var(--brand);margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,3.4vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(243,246,249,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;color:var(--brand);font-size:1.08rem;letter-spacing:.5px}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;letter-spacing:1px;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .8rem;font-size:.95rem;color:var(--brand);cursor:pointer;
+}
+.primary-nav{display:flex;gap:.2rem;flex-wrap:wrap;margin-left:auto}
+.primary-nav a{
+  padding:.45rem .8rem;border-radius:8px;color:var(--ink-soft);font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.primary-nav a:hover{background:#e6edf3;color:var(--brand);text-decoration:none}
+@media (max-width:860px){
+  .nav-toggle{display:inline-block}
+  .primary-nav{
+    display:none;width:100%;flex-direction:column;margin:0;
+    border-top:1px solid var(--line);padding-top:.5rem;
+  }
+  .primary-nav.open{display:flex}
+  .primary-nav a{padding:.65rem .5rem}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 88% -10%,rgba(199,106,61,.22),transparent 60%),
+    linear-gradient(160deg,#1b3a5c,#24496e 55%,#2f6f8f);
+  color:#eaf2f8;
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.4rem,5vw,4rem);
+}
+.hero h1{color:#fff}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.18rem);color:#d3e4ef;max-width:46em}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.96rem;transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(199,106,61,.35)}
+.btn-primary:hover{background:#b45b30;color:#fff}
+.btn-ghost{background:transparent;color:#eaf2f8;border-color:rgba(234,242,248,.55)}
+.btn-ghost:hover{background:rgba(234,242,248,.14);color:#fff}
+.hero-figure{
+  border-radius:18px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.35);
+  border:1px solid rgba(234,242,248,.22);
+}
+.hero-figure figcaption{
+  background:rgba(11,24,37,.86);color:#cfe0ec;font-size:.82rem;padding:.55rem .9rem;
+}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.6rem);flex-wrap:wrap;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(234,242,248,.22)}
+.hero-stats div{min-width:110px}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.86rem;color:#b9d0e0}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:52em;margin-bottom:1.8rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.82rem;letter-spacing:2px;color:var(--accent);
+  font-weight:700;margin-bottom:.4rem;
+}
+.sec-head p{color:var(--ink-soft)}
+.band{background:#eaeff4;border-block:1px solid var(--line)}
+
+/* grid cards */
+.grid{display:grid;gap:clamp(1rem,2.2vw,1.6rem)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:1000px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bccfdd}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#dfe8ee}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tagline{display:flex;gap:.4rem;flex-wrap:wrap}
+.tag{
+  font-size:.76rem;padding:.16rem .6rem;border-radius:999px;
+  background:#e8f0f5;color:#2a5b76;border:1px solid #cfe0ea;
+}
+.tag.accent{background:var(--accent-soft);color:#8f4620;border-color:#e8cbb8}
+.card-body p{color:var(--ink-soft);font-size:.94rem;margin:0}
+.card-meta{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:#6d8296;padding-top:.6rem;border-top:1px dashed var(--line)}
+
+/* filter */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  background:var(--card);border:1px solid var(--line);color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem}
+.search-row input{
+  flex:1 1 240px;padding:.65rem .9rem;border-radius:10px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink);font-size:.95rem;
+}
+.search-row input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,111,143,.18)}
+#filterFeedback{font-size:.88rem;color:var(--ink-soft);min-height:1.4em;margin-bottom:.8rem}
+.empty{padding:1.6rem;text-align:center;color:#6d8296;border:1px dashed var(--line);border-radius:var(--radius);background:var(--card)}
+
+/* article list */
+.article{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;transition:box-shadow .2s,border-color .2s}
+.article:hover{box-shadow:var(--shadow);border-color:#bccfdd}
+.article h3{margin-bottom:.35rem}
+.article .meta{font-size:.83rem;color:#6d8296;margin-bottom:.5rem}
+.article p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.6rem}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem}
+@media (max-width:1000px){.gallery{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:640px){.gallery{grid-template-columns:repeat(2,1fr)}}
+.gallery figure{margin:0;border-radius:12px;overflow:hidden;position:relative;border:1px solid var(--line);background:#dfe8ee}
+.gallery img{aspect-ratio:1/1;object-fit:cover;transition:transform .45s}
+.gallery figure:hover img{transform:scale(1.06)}
+.gallery figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.55rem .7rem;font-size:.78rem;
+  color:#fff;background:linear-gradient(transparent,rgba(11,24,37,.82));
+}
+
+/* interactive list */
+.action-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+@media (max-width:760px){.action-list{grid-template-columns:1fr}}
+.action-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;display:flex;flex-direction:column;gap:.7rem;
+}
+.action-item h3{margin:0}
+.action-item p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.act-btns{display:flex;gap:.5rem;flex-wrap:wrap}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:#eef3f7;border:1px solid var(--line);
+  border-radius:999px;padding:.38rem .85rem;font-size:.86rem;color:var(--ink-soft);cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.mini-btn:hover{background:#e2ecf3;color:var(--brand);transform:translateY(-1px)}
+.mini-btn[data-on="true"]{background:var(--accent-soft);border-color:#e2b9a2;color:#8f4620}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--card);margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;
+  font-weight:600;color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f0f5f8}
+.faq-q .ind{color:var(--accent);font-size:1.15rem;transition:transform .2s}
+.faq-q[aria-expanded="true"] .ind{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-a p{color:var(--ink-soft);font-size:.94rem;padding:.2rem 0 1rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#1b3a5c,#2f6f8f);
+  color:#eaf2f8;border-radius:20px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.5rem;align-items:center;
+}
+@media (max-width:820px){.cta{grid-template-columns:1fr}}
+.cta h2{color:#fff}
+.cta p{color:#cfe0ec;margin-bottom:1.1rem}
+.cta .form-inline{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta input{
+  flex:1 1 200px;padding:.7rem .9rem;border-radius:10px;border:1px solid rgba(234,242,248,.4);
+  background:rgba(255,255,255,.08);color:#fff;font-size:.95rem;
+}
+.cta input::placeholder{color:#b9d0e0}
+.cta input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.16)}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:120;max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+.site-footer{background:#0f1e2b;color:#b9cbd8;padding:3rem 0 1.6rem;font-size:.92rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:1.6rem}
+@media (max-width:900px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.footer-grid{grid-template-columns:1fr}}
+.site-footer a{color:#b9cbd8}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.copyright{border-top:1px solid #23384a;margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8fa6b7}
+#toTop{
+  position:fixed;right:20px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--brand);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="声屿数字影像实验室首页">
+      <span class="mark" aria-hidden="true">SY</span>
+      <span>声屿数字影像实验室</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">栏目导航</button>
+    <nav class="primary-nav" id="primaryNav" aria-label="主导航">
+      <a href="#works">作品档案</a>
+      <a href="#craft">制作观察</a>
+      <a href="#looks">影像质感</a>
+      <a href="#studio">工作室</a>
+      <a href="#journal">行业札记</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>国产亚州v一二三综合</h1>
+        <p class="lead">我们把国产亚州v一二三综合理解为一套持续更新的中文影像内容体系：既有原创短片的叙事练习，也有对拍摄工艺、色彩语言与制作流程的长期记录。声屿数字影像实验室自2016年起以此为栏目核心，把每一次拍摄的取舍写下来、把每一帧的画面留下来。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看作品档案</a>
+          <a class="btn btn-ghost" href="#craft">读制作观察</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>142</b><span>部短片档案收录</span></div>
+          <div><b>9年</b><span>制作与观察积累</span></div>
+          <div><b>26</b><span>组工艺专题拆解</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="国产亚州v一二三综合栏目的拍摄现场：摄影师在灯架旁调整机位与画面构图" loading="eager" width="900" height="563">
+        <figcaption>栏目拍摄现场 · 顺光与侧逆光交替的日常取景</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 作品档案 -->
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">WORKS ARCHIVE</span>
+        <h2>作品档案：国产亚州v一二三综合的短片序列</h2>
+        <p>这一栏目按题材与制作方式归档短片作品。每部作品都附有拍摄手记与流程说明，方便观众从画面回到制作现场，也方便同行对照参考。你可以用标签筛选，也可以直接检索片名或关键词。</p>
+      </div>
+
+      <div class="search-row">
+        <label class="sr-only" for="workSearch">检索作品</label>
+        <input id="workSearch" type="search" placeholder="输入片名、题材或工艺关键词，例如：夜景、手持、色彩" autocomplete="off">
+      </div>
+      <div class="filter-bar" role="group" aria-label="作品标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="叙事" aria-pressed="false">叙事短片</button>
+        <button class="chip" data-filter="纪录" aria-pressed="false">纪录影像</button>
+        <button class="chip" data-filter="工艺" aria-pressed="false">工艺试验</button>
+        <button class="chip" data-filter="夜景" aria-pressed="false">夜景题材</button>
+      </div>
+      <p id="filterFeedback" role="status" aria-live="polite">共 6 部作品，当前显示全部。</p>
+
+      <div class="grid grid-3" id="workGrid">
+        <article class="card" data-tags="叙事 夜景">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="叙事短片《夜航段落》的夜景路灯画面，用于国产亚州v一二三综合作品档案" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <div class="tagline"><span class="tag">叙事短片</span><span class="tag accent">夜景</span></div>
+            <h3>《夜航段落》</h3>
+            <p>以城市夜间通勤为线索的十二分钟短片。拍摄以手持与稳定器交替完成，重点练习低照度下的曝光保守策略与肤色还原。</p>
+            <div class="card-meta"><span>2025 · 12 分钟</span><span>观看手记</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="纪录 工艺">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=700&q=70" alt="纪录影像《山脊上的信号》拍摄地远景，体现国产亚州v一二三综合的纪录影像方向" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <div class="tagline"><span class="tag">纪录影像</span><span class="tag">工艺</span></div>
+            <h3>《山脊上的信号》</h3>
+            <p>记录山区信号维护者的日常工作。全片以自然光为主，补光只做最低限度的面部提亮，保留环境原有的阴影层次。</p>
+            <div class="card-meta"><span>2025 · 26 分钟</span><span>拍摄笔记</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="工艺 夜景">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="工艺试验短片中的夜景取景器画面，对应国产亚州v一二三综合的色彩试验内容" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <div class="tagline"><span class="tag">工艺试验</span><span class="tag accent">夜景</span></div>
+            <h3>《色温偏移实验》</h3>
+            <p>在固定场景下比较三种白平衡取向的观感差异。结论并不玄妙：先确定肤色，再谈氛围，顺序反了往往要返工。</p>
+            <div class="card-meta"><span>2024 · 8 分钟</span><span>参数对照</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="叙事 工艺">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500210600161-a8b0d1c3c1a7?auto=format&fit=crop&w=700&q=70" alt="叙事短片《三分钟回声》的室内双人对话场景，属于国产亚州v一二三综合叙事栏目" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <div class="tagline"><span class="tag">叙事短片</span><span class="tag">工艺</span></div>
+            <h3>《三分钟回声》</h3>
+            <p>单场景双人对话练习。用两机位交叉覆盖完成全部对白，剪辑时只保留必要的反应镜头，减少无意义的切换。</p>
+            <div class="card-meta"><span>2024 · 3 分钟</span><span>机位图</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="纪录 叙事">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?auto=format&fit=crop&w=700&q=70" alt="纪录作品《市场的清晨》中的人物纪实画面，国产亚州v一二三综合纪实内容示例" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <div class="tagline"><span class="tag">纪录影像</span><span class="tag">叙事</span></div>
+            <h3>《市场的清晨》</h3>
+            <p>用三个清晨完成拍摄的市集人物速写。选择在开市前四十分钟进入，避开人流高峰，换来更从容的观察距离。</p>
+            <div class="card-meta"><span>2023 · 18 分钟</span><span>现场记录</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="工艺">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=70" alt="工艺试验中的镜头与稳定设备调试画面，对应国产亚州v一二三综合的制作工艺板块" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <div class="tagline"><span class="tag">工艺试验</span></div>
+            <h3>《一镜到底的边界》</h3>
+            <p>讨论长镜头的实用边界：什么时候该保留连续运动，什么时候切分反而更尊重观众的注意力。</p>
+            <div class="card-meta"><span>2023 · 11 分钟</span><span>拆解文档</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 制作观察 -->
+  <section id="craft" class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">CRAFT NOTES</span>
+        <h2>制作观察：从布光到后期的九条经验</h2>
+        <p>国产亚州v一二三综合的内容之所以能持续更新，靠的不是一次性的灵感，而是把制作过程拆到足够细，再一条条记录。以下九条经验来自近两年的拍摄现场，按流程顺序整理。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="article">
+          <div class="meta">布光 · 阅读约 4 分钟</div>
+          <h3>先把主光放低半米</h3>
+          <p>很多初学拍摄的面部阴影过重，是因为主光位置过高。把灯位下调半米、再略微前移，眼窝与鼻下的阴影会明显缓和，人物看起来更放松。这个动作几乎不增加成本，却常被忽略。</p>
+        </article>
+        <article class="article">
+          <div class="meta">取景 · 阅读约 3 分钟</div>
+          <h3>背景要能说明地点</h3>
+          <p>短片里的人物不能悬在空中。哪怕只拍中景，也要让背景保留一条能说明地点的线索：门牌、站牌、货架、窗外的街道。观众不需要被解释，但需要被安放。</p>
+        </article>
+        <article class="article">
+          <div class="meta">录音 · 阅读约 4 分钟</div>
+          <h3>同期声的价值在于空间</h3>
+          <p>干净的对白可以后期补录，但空间感补不回来。拍摄时保留一段不加音乐的环境声，剪辑时往往是救命素材，它让画面之间的跳转显得自然。</p>
+        </article>
+        <article class="article">
+          <div class="meta">调色 · 阅读约 5 分钟</div>
+          <h3>肤色优先于风格</h3>
+          <p>风格化调色最容易失控的地方是肤色。建议先在示波器上把肤色落在稳定区间，再做整体氛围偏移。氛围可以讨论，肤色失真观众一眼就能察觉。</p>
+        </article>
+        <article class="article">
+          <div class="meta">剪辑 · 阅读约 4 分钟</div>
+          <h3>删掉第一个反应镜头</h3>
+          <p>初剪时我们习惯给每个动作都配一个反应镜头，结果节奏被拖慢。经验是：删掉第一个反应，往往节奏立刻变好；必须保留的，会在第二遍看时自己冒出来。</p>
+        </article>
+        <article class="article">
+          <div class="meta">流程 · 阅读约 3 分钟</div>
+          <h3>现场做一份最低素材清单</h3>
+          <p>无论拍摄多赶，收工前对照清单确认：主镜头、备用角度、环境声、空镜、关键道具特写。缺一项，后期就要多花半天。这份清单比任何复杂计划都实用。</p>
+        </article>
+        <article class="article">
+          <div class="meta">设备 · 阅读约 3 分钟</div>
+          <h3>轻装不是妥协</h3>
+          <p>小团队的价值在于移动速度。把设备压缩到一人能背走的程度，换来的是更多机位尝试与更少的现场等待。画面质量的下限由光线与构图决定，而非器材数量。</p>
+        </article>
+        <article class="article">
+          <div class="meta">叙事 · 阅读约 4 分钟</div>
+          <h3>让冲突发生在一个空间里</h3>
+          <p>短片的篇幅容不下太多场景。把冲突集中在一个空间，用时间推进、用人物进出制造变化，比频繁换景更容易建立张力，也更节省制作资源。</p>
+        </article>
+        <article class="article">
+          <div class="meta">发布 · 阅读约 3 分钟</div>
+          <h3>给作品配一份可检索的说明</h3>
+          <p>作品发布时附上简短的制作说明：拍摄周期、机位数量、主要难点。这些文字让观众理解画面的来之不易，也让作品在检索时更容易被真正需要的人找到。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影像质感 -->
+  <section id="looks">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">VISUAL TEXTURE</span>
+        <h2>影像质感：色彩、光线与画面的分寸</h2>
+        <p>质感不是滤镜的名字，而是一连串具体选择的累积。以下画面来自不同题材的拍摄，记录了我们对国产亚州v一二三综合影像语言的理解：克制、清楚、留有余地。</p>
+      </div>
+      <div class="gallery">
+        <figure><img src="https://images.unsplash.com/photo-1533228876829-65c94e7b5025?auto=format&fit=crop&w=520&q=70" alt="低照度环境下的窗边光画面，展示国产亚州v一二三综合的自然光取向" loading="lazy" width="520" height="520"><figcaption>窗边自然光 · 保留阴影</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=520&q=70" alt="影院银幕与观众席的暗部画面，对应国产亚州v一二三综合的观影场景记录" loading="lazy" width="520" height="520"><figcaption>银幕暗部 · 层次优先</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=520&q=70" alt="夜间街道霓虹与湿地面反光的画面，用于国产亚州v一二三综合夜景视觉示例" loading="lazy" width="520" height="520"><figcaption>夜色反光 · 色温分层</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=520&q=70" alt="拍摄现场监视器前的对焦检查画面，体现国产亚州v一二三综合的制作细节" loading="lazy" width="520" height="520"><figcaption>监视器前 · 对焦确认</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1601506521793-dc748fc80b67?auto=format&fit=crop&w=520&q=70" alt="人物侧脸的中近景画面，展示肤色还原与国产亚州v一二三综合的人像质感" loading="lazy" width="520" height="520"><figcaption>中近景 · 肤色先立住</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=520&q=70" alt="户外逆光轮廓画面，对应国产亚州v一二三综合提供的用光观察" loading="lazy" width="520" height="520"><figcaption>逆光轮廓 · 边缘控制</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=520&q=70" alt="山野远景与天空分层画面，用于国产亚州v一二三综合纪录影像的地景观察" loading="lazy" width="520" height="520"><figcaption>地景远景 · 空气感</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=520&q=70" alt="唱片与监听设备的工作台画面，体现国产亚州v一二三综合的声音制作环节" loading="lazy" width="520" height="520"><figcaption>声音台 · 环境层次</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 互动区：点赞/收藏 -->
+  <section id="studio" class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">STUDIO PICKS</span>
+        <h2>工作室精选：值得反复看的三组片段</h2>
+        <p>这一区域是我们内部复看频率最高的片段。你可以为喜欢的片段点赞、加入收藏，或者复制链接分享给同组伙伴。所有状态都会即时反馈，不会打断阅读。</p>
+      </div>
+
+      <div class="action-list">
+        <article class="action-item">
+          <h3>片段一 · 清晨四点的市场走廊</h3>
+          <p>无对白的三分钟长镜头，只有推车声与远处的开门声。它证明了声音可以独立承担叙事，前提是画面足够安静。</p>
+          <div class="act-btns">
+            <button class="mini-btn" data-like="1"><span aria-hidden="true">♡</span> 点赞 <b data-count="1">86</b></button>
+            <button class="mini-btn" data-save="1" data-on="false"><span aria-hidden="true">☆</span> <span>收藏</span></button>
+            <button class="mini-btn" data-copy="1"><span aria-hidden="true">⧉</span> 复制链接</button>
+          </div>
+        </article>
+
+        <article class="action-item">
+          <h3>片段二 · 雨夜车窗的色温练习</h3>
+          <p>同一段路拍了两遍，一遍偏向冷调，一遍保留暖调。两个版本并置时，差异比任何参数说明都直观。</p>
+          <div class="act-btns">
+            <button class="mini-btn" data-like="2"><span aria-hidden="true">♡</span> 点赞 <b data-count="2">54</b></button>
+            <button class="mini-btn" data-save="2" data-on="false"><span aria-hidden="true">☆</span> <span>收藏</span></button>
+            <button class="mini-btn" data-copy="2"><span aria-hidden="true">⧉</span> 复制链接</button>
+          </div>
+        </article>
+
+        <article class="action-item">
+          <h3>片段三 · 山脊信号塔的日常</h3>
+          <p>全片只有一次人工补光，其余依靠云层散射。它提醒我们：天气不总是敌人，有时是最省钱的柔光设备。</p>
+          <div class="act-btns">
+            <button class="mini-btn" data-like="3"><span aria-hidden="true">♡</span> 点赞 <b data-count="3">73</b></button>
+            <button class="mini-btn" data-save="3" data-on="false"><span aria-hidden="true">☆</span> <span>收藏</span></button>
+            <button class="mini-btn" data-copy="3"><span aria-hidden="true">⧉</span> 复制链接</button>
+          </div>
+        </article>
+
+        <article class="action-item">
+          <h3>片段四 · 双人对白的反应镜头</h3>
+          <p>我们保留了一个长反应镜头而没有切走。测试观众表示，正是这段停顿让后面的对白有了重量。</p>
+          <div class="act-btns">
+            <button class="mini-btn" data-like="4"><span aria-hidden="true">♡</span> 点赞 <b data-count="4">41</b></button>
+            <button class="mini-btn" data-save="4" data-on="false"><span aria-hidden="true">☆</span> <span>收藏</span></button>
+            <button class="mini-btn" data-copy="4"><span aria-hidden="true">⧉</span> 复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 行业札记 -->
+  <section id="journal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">JOURNAL</span>
+        <h2>行业札记：关于影像内容的近况与判断</h2>
+        <p>国产亚州v一二三综合不是一个封闭的片单，而是一个持续观察的窗口。以下札记记录我们在制作与观看两端看到的变化，供同行与观众参考。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="article">
+          <div class="meta">2026 年 11 月 · 观察</div>
+          <h3>短片的观看场景正在回到小屏</h3>
+          <p>越来越多的观众在通勤路上完成短片观看，这直接影响了开场设计：前十五秒必须建立人物与空间，否则很难留住注意力。我们在新片里尝试把关键信息提前，效果比预期更明显。</p>
+        </article>
+        <article class="article">
+          <div class="meta">2026 年 10 月 · 工艺</div>
+          <h3>自然光拍摄的比重继续上升</h3>
+          <p>设备感光度提升后，许多原本必须布光的场景可以依靠环境光完成。但这也带来新的问题：光比失控的情况变多。我们的做法是提前勘景，记录一天内光线变化的时段。</p>
+        </article>
+        <article class="article">
+          <div class="meta">2026 年 9 月 · 内容</div>
+          <h3>地域细节成为短片的辨识度来源</h3>
+          <p>方言、街景、物件、饮食，这些具体的地域元素让作品拥有无法被轻易复制的气质。我们鼓励创作者在熟悉的土地上取景，而不要追逐抽象的美学标签。</p>
+        </article>
+        <article class="article">
+          <div class="meta">2026 年 8 月 · 协作</div>
+          <h3>小团队的分工越清晰越高效</h3>
+          <p>四人以内的团队更适合明确的角色：谁负责画面、谁负责声音、谁负责现场协调。交叉负责听起来灵活，实际常常导致关键环节无人兜底。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于栏目定位、内容范围与协作方式，以下是观众和同行问得最多的几个问题。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">国产亚州v一二三综合具体包含哪些内容？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>栏目包含原创短片档案、制作工艺观察、影像质感图集与行业札记四类内容。所有作品均附拍摄说明，方便读者从成片回到制作过程。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品档案多久更新一次？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>通常每月更新一到两部短片档案，工艺专题按实际拍摄节奏发布，平均每季度完成一组较完整的拆解。更新会同步在栏目导航与页脚标注。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以投稿或参与协作吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。我们接受短片投稿与制作经验分享，投稿时请附上拍摄周期、使用的设备与主要难点。编辑部会在两周内回复初步意见。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">使用本站内容需要注意什么？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页内文字与结构为栏目原创，欢迎在注明出处的前提下引用。图片来自公开图库，仅用于栏目视觉示意，具体授权以图库页面为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何联系工作室？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可通过页面底部的订阅入口留下联系方式，或使用投稿入口说明需求。我们更倾向于先收到文字说明，再安排具体沟通。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA 订阅 + 投稿 -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅栏目更新</h2>
+          <p>每月一封邮件，汇总新上线的短片档案与工艺观察。没有冗余推送，只保留值得点开的内容。</p>
+          <div class="form-inline">
+            <label class="sr-only" for="subEmail">订阅邮箱</label>
+            <input id="subEmail" type="email" placeholder="输入邮箱地址" autocomplete="email">
+            <button class="btn btn-primary" id="subBtn" type="button">订阅更新</button>
+          </div>
+        </div>
+        <div>
+          <h3 style="color:#fff;margin-bottom:.6rem">投稿与协作</h3>
+          <p>有想分享的短片或制作经验？简要说明题材与拍摄周期，我们会认真读。</p>
+          <button class="btn btn-ghost" id="openSubmit" type="button">打开投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>声屿数字影像实验室</h3>
+        <p>以原创短片与影像制作工艺为核心的内容与研究机构，运营国产亚州v一二三综合影像栏目，持续记录中文影像的具体做法。</p>
+      </div>
+      <div>
+        <h3>栏目</h3>
+        <ul>
+          <li><a href="#works">作品档案</a></li>
+          <li><a href="#craft">制作观察</a></li>
+          <li><a href="#looks">影像质感</a></li>
+          <li><a href="#journal">行业札记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于</h3>
+        <ul>
+          <li><a href="#studio">工作室精选</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">订阅更新</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>邮箱：hello@shengyulab.example</li>
+        </ul>
+        <p style="margin-top:.6rem;font-size:.84rem;color:#8fa6b7">内容仅供栏目展示与交流参考，图片版权归原图库作者所有。</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 声屿数字影像实验室 · 国产亚州v一二三综合影像栏目</span>
+      <span>本站内容为栏目原创整理</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 作品筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var searchInput = document.getElementById('workSearch');
+  var feedback = document.getElementById('filterFeedback');
+  var activeFilter = 'all';
+
+  function updateFeedback(count, label){
+    feedback.textContent = '共 ' + count + ' 部作品，当前显示：' + label + '。';
+  }
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchFilter = activeFilter === 'all' || tags.indexOf(activeFilter) > -1;
+      var matchQuery = !q || text.indexOf(q) > -1;
+      var show = matchFilter && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var label = activeFilter === 'all' ? '全部' : activeFilter;
+    if(q) label += ' · 关键词“' + searchInput.value.trim() + '”';
+    updateFeedback(visible, label);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 + 收藏 + 复制 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var id = btn.getAttribute('data-like');
+      var countEl = btn.querySelector('[data-count="' + id + '"]');
+      var liked = btn.getAttribute('data-on') === 'true';
+      var n = parseInt(countEl.textContent, 10) || 0;
+      if(liked){
+        countEl.textContent = n - 1;
+        btn.setAttribute('data-on','false');
+        btn.style.background = '';
+        btn.style.borderColor = '';
+        btn.style.color = '';
+        toast('已取消点赞');
+      }else{
+        countEl.textContent = n + 1;
+        btn.setAttribute('data-on','true');
+        btn.style.background = 'var(--accent-soft)';
+        btn.style.borderColor = '#e2b9a2';
+        btn.style.color = '#8f4620';
+        toast('已点赞，感谢你的认可');
+      }
+    });
+  });
+
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('data-on') === 'true';
+      var txt = btn.querySelector('span:last-child');
+      if(on){
+        btn.setAttribute('data-on','false');
+        btn.style.background = '';
+        btn.style.borderColor = '';
+        btn.style.color = '';
+        if(txt) txt.textContent = '收藏';
+        toast('已取消收藏');
+      }else{
+        btn.setAttribute('data-on','true');
+        btn.style.background = 'var(--accent-soft)';
+        btn.style.borderColor = '#e2b9a2';
+        btn.style.color = '#8f4620';
+        if(txt) txt.textContent = '已收藏';
+        toast('已加入收藏');
+      }
+    });
+  });
+
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var id = btn.getAttribute('data-copy');
+      var link = location.origin + location.pathname + '#studio' + '-clip-' + id;
+      function done(){ toast('链接已复制到剪贴板'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){
+          fallbackCopy(link); done();
+        });
+      }else{
+        fallbackCopy(link); done();
+      }
+    });
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(expanded){
+        panel.style.maxHeight = '0px';
+      }else{
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 订阅 */
+  document.getElementById('subBtn').addEventListener('click', function(){
+    var email = document.getElementById('subEmail').value.trim();
+    if(!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      toast('请填写有效的邮箱地址');
+      return;
+    }
+    toast('订阅成功，我们会在每月更新时通知你');
+    document.getElementById('subEmail').value = '';
+  });
+
+  /* 投稿入口 */
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    toast('投稿入口已开启：请将作品说明发送至 hello@shengyulab.example');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
